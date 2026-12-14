@@ -1,0 +1,15 @@
+{
+  "slug": "WeiWM",
+  "name": "魏微明",
+  "englishName": "Weiming Wei",
+  "wcaId": "2025WEIW01",
+  "ccsId": "8700000000000005568",
+  "ccaId": "11346",
+  "oneId": "7907",
+  "knownCcsCompetitionIds": [
+    "8710100000000000306",
+    "8710100000000000216"
+  ],
+  "curatedFile": null,
+  "output": "./public/results.json"
+}
