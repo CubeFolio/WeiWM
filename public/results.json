@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-15T15:12:09.464Z",
+  "checkedAt": "2026-12-16T14:19:49.307Z",
   "profile": {
     "name": "魏微明",
     "englishName": "Weiming Wei",
@@ -1692,5 +1692,18 @@
     ],
     "message": "已自动同步 11 场共 23 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": []
+  "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+    }
+  ]
 }
