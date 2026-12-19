@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:17:15.731Z",
+  "checkedAt": "2026-12-19T13:59:46.290Z",
   "profile": {
     "name": "魏微明",
     "englishName": "Weiming Wei",
@@ -1322,8 +1322,8 @@
         "name": "2026CCA江西冬季魔方赛",
         "date": "2026-12-13",
         "endDate": "2026-12-13",
-        "compStatus": 3,
-        "finalized": false
+        "compStatus": 4,
+        "finalized": true
       },
       {
         "id": "131",
@@ -1475,7 +1475,7 @@
         }
       ]
     },
-    "message": "已归档 4 场共 14 条 CCA 记录（3 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
+    "message": "已归档 4 场共 14 条 CCA 记录（4 场已定稿走缓存；每月首日拉赛程，赛事当日按名单抓取）。"
   },
   "onecube": {
     "status": "published",
@@ -1692,18 +1692,5 @@
     ],
     "message": "已自动同步 11 场共 23 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": [
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000306 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000306/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
-    }
-  ]
+  "notices": []
 }
