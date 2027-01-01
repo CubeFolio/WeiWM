@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2027-01-01T00:53:18.225Z",
+  "checkedAt": "2027-01-01T20:57:59.509Z",
   "profile": {
     "name": "魏微明",
     "englishName": "Weiming Wei",
@@ -1701,6 +1701,14 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000234 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000234/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000236 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000236/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
